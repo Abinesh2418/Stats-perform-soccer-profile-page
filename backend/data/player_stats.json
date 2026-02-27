@@ -1,0 +1,106 @@
+{
+  "players": {
+    "1": {
+      "player_id": "1",
+      "name": "Marcus Rivera",
+      "nationality": "Spain",
+      "date_of_birth": "1995-03-12",
+      "position": "Forward",
+      "current_team_id": "101",
+      "current_team_name": "FC Barcelona",
+      "headshot_url": "https://this-url-does-not-exist.example.com/broken-headshot.png",
+      "seasons": [
+        {
+          "season": "2022-23",
+          "team_id": "101",
+          "team_name": "FC Barcelona",
+          "appearances": 34,
+          "goals": 28,
+          "assists": 9,
+          "yellow_cards": 5,
+          "red_cards": 0,
+          "minutes": 2890,
+          "shots": 112,
+          "xg": 24.3
+        },
+        {
+          "season": "2023-24",
+          "team_id": "101",
+          "team_name": "FC Barcelona",
+          "appearances": 30,
+          "goals": 22,
+          "assists": 11,
+          "yellow_cards": 3,
+          "red_cards": 1,
+          "minutes": 2610,
+          "shots": 95,
+          "xg": 20.1
+        },
+        {
+          "season": "2024-25",
+          "team_id": "101",
+          "team_name": "FC Barcelona",
+          "appearances": 25,
+          "goals": 18,
+          "assists": 7,
+          "yellow_cards": 4,
+          "red_cards": 0,
+          "minutes": 2105,
+          "shots": 78,
+          "xg": 16.8
+        }
+      ]
+    },
+    "2": {
+      "player_id": "2",
+      "name": "Lena Schneider",
+      "nationality": "Germany",
+      "date_of_birth": "1998-07-22",
+      "position": "Midfielder",
+      "current_team_id": "202",
+      "current_team_name": "Bayern Munich",
+      "headshot_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Soccer_ball.svg",
+      "seasons": [
+        {
+          "season": "2022-23",
+          "team_id": "202",
+          "team_name": "Bayern Munich",
+          "appearances": 32,
+          "goals": 7,
+          "assists": 14,
+          "yellow_cards": 6,
+          "red_cards": 0,
+          "minutes": 2750,
+          "shots": 48,
+          "xg": 5.9
+        },
+        {
+          "season": "2023-24",
+          "team_id": "202",
+          "team_name": "Bayern Munich",
+          "appearances": 28,
+          "goals": 10,
+          "assists": 12,
+          "yellow_cards": 4,
+          "red_cards": 0,
+          "minutes": 2340,
+          "shots": 55,
+          "xg": 8.2
+        },
+        {
+          "season": "2024-25",
+          "team_id": "202",
+          "team_name": "Bayern Munich",
+          "appearances": 20,
+          "goals": 6,
+          "assists": 8,
+          "yellow_cards": 2,
+          "red_cards": 0,
+          "minutes": 1700,
+          "shots": 35,
+          "xg": null
+        }
+      ]
+    }
+  }
+}
